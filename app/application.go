@@ -16,6 +16,21 @@ type Application struct {
 	Config Config
 }
 
+// Constructor for config
+func NewConfig(addr string) Config {
+	return Config{
+		Addr: addr,
+	}
+}
+
+// Constructor for Application
+
+func NewApplication(cfg Config) *Application {
+	return &Application{
+		Config: cfg,
+	}
+}
+
 // member function
 func (app *Application) Run() error {
 
